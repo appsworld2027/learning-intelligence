@@ -1,0 +1,1874 @@
+{
+  "version": "prd-1.0-draft",
+  "publicationStatus": "not-reviewed",
+  "source": "docs/PRODUCT_SPECIFICATION.md §4",
+  "skills": [
+    {
+      "skill": "ART",
+      "title": "Drawing, painting and creative art",
+      "sourceAnchors": [
+        "R01",
+        "R04"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "ART-01",
+          "title": "Mark-making and tool control",
+          "levels": [
+            {
+              "id": "ART-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores marks",
+                "chooses a comfortable tool"
+              ]
+            },
+            {
+              "id": "ART-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Makes intentional straight/curved strokes",
+                "varies pressure"
+              ]
+            },
+            {
+              "id": "ART-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Controls strokes within a chosen large region",
+                "changes direction near a boundary"
+              ]
+            },
+            {
+              "id": "ART-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Adapts line weight, scale and tool for intended effect"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ART-02",
+          "title": "Shape and representation",
+          "levels": [
+            {
+              "id": "ART-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Notices shapes and traces with fingers"
+              ]
+            },
+            {
+              "id": "ART-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Draws simple enclosed forms",
+                "combines two forms"
+              ]
+            },
+            {
+              "id": "ART-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Represents familiar objects using several shapes",
+                "adds details"
+              ]
+            },
+            {
+              "id": "ART-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Plans and revises a scene using chosen forms and details"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ART-03",
+          "title": "Colour and media",
+          "levels": [
+            {
+              "id": "ART-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores colours and textures"
+              ]
+            },
+            {
+              "id": "ART-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Selects colours intentionally",
+                "tries mixing"
+              ]
+            },
+            {
+              "id": "ART-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Predicts simple colour mixtures",
+                "uses contrast"
+              ]
+            },
+            {
+              "id": "ART-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Chooses palette and media to express an idea"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ART-04",
+          "title": "Composition and space",
+          "levels": [
+            {
+              "id": "ART-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Places marks freely"
+              ]
+            },
+            {
+              "id": "ART-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Places objects in a chosen area",
+                "notices relative size"
+              ]
+            },
+            {
+              "id": "ART-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Organises multiple objects",
+                "explores foreground/background"
+              ]
+            },
+            {
+              "id": "ART-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Makes deliberate spatial choices",
+                "explains arrangement"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ART-05",
+          "title": "Expression and reflection",
+          "levels": [
+            {
+              "id": "ART-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Enjoys making and talking about marks"
+              ]
+            },
+            {
+              "id": "ART-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Names or gestures about an idea",
+                "makes own choices"
+              ]
+            },
+            {
+              "id": "ART-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Communicates a story through art",
+                "tries an alternative"
+              ]
+            },
+            {
+              "id": "ART-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Creates and revises a personal project",
+                "describes decisions"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "LIT",
+      "title": "Phonics and foundational literacy",
+      "sourceAnchors": [
+        "R01",
+        "R05",
+        "R06"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "LIT-01",
+          "title": "Sound awareness",
+          "levels": [
+            {
+              "id": "LIT-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Notices environmental sounds",
+                "joins rhymes"
+              ]
+            },
+            {
+              "id": "LIT-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Identifies initial sounds in familiar words",
+                "explores syllables"
+              ]
+            },
+            {
+              "id": "LIT-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Orally blends and segments simple phoneme sequences"
+              ]
+            },
+            {
+              "id": "LIT-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Manipulates sounds in increasingly complex words"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LIT-02",
+          "title": "Print and grapheme knowledge",
+          "levels": [
+            {
+              "id": "LIT-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Handles books",
+                "notices familiar symbols"
+              ]
+            },
+            {
+              "id": "LIT-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Recognises explicitly taught sound–symbol correspondences"
+              ]
+            },
+            {
+              "id": "LIT-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Recalls taught correspondences in varied examples"
+              ]
+            },
+            {
+              "id": "LIT-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Applies broader taught correspondences in unfamiliar decodable words"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LIT-03",
+          "title": "Decoding",
+          "levels": [
+            {
+              "id": "LIT-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Listens to and joins shared reading"
+              ]
+            },
+            {
+              "id": "LIT-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Blends taught sounds in simple words with support"
+              ]
+            },
+            {
+              "id": "LIT-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Reads decodable words and short sentences independently"
+              ]
+            },
+            {
+              "id": "LIT-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Reads connected decodable text with increasing accuracy and meaning"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LIT-04",
+          "title": "Encoding and handwriting",
+          "levels": [
+            {
+              "id": "LIT-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Makes intentional marks",
+                "explores letter-like forms"
+              ]
+            },
+            {
+              "id": "LIT-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Forms taught symbols with accessible tools",
+                "matches sounds"
+              ]
+            },
+            {
+              "id": "LIT-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Segments familiar words and writes using taught correspondences"
+              ]
+            },
+            {
+              "id": "LIT-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Writes simple meaningful phrases",
+                "rereads and revises with support"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LIT-05",
+          "title": "Comprehension and fluency",
+          "levels": [
+            {
+              "id": "LIT-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Responds to picture stories"
+              ]
+            },
+            {
+              "id": "LIT-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Retells familiar events",
+                "understands simple questions"
+              ]
+            },
+            {
+              "id": "LIT-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Connects decoded words and sentence meaning"
+              ]
+            },
+            {
+              "id": "LIT-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Retells, predicts and explains age-appropriate text using evidence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "YOG",
+      "title": "Yoga",
+      "sourceAnchors": [
+        "R01",
+        "R07",
+        "R10"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "YOG-01",
+          "title": "Body awareness",
+          "levels": [
+            {
+              "id": "YOG-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Identifies body parts",
+                "notices comfort"
+              ]
+            },
+            {
+              "id": "YOG-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Copies simple comfortable body positions"
+              ]
+            },
+            {
+              "id": "YOG-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Names or signals comfort and discomfort",
+                "chooses a variation"
+              ]
+            },
+            {
+              "id": "YOG-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Selects an appropriate comfortable movement and explains why"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YOG-02",
+          "title": "Mobility and posture",
+          "levels": [
+            {
+              "id": "YOG-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores gentle movement within comfort"
+              ]
+            },
+            {
+              "id": "YOG-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Moves through basic coach-approved shapes with guidance"
+              ]
+            },
+            {
+              "id": "YOG-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Transitions between approved shapes with control"
+              ]
+            },
+            {
+              "id": "YOG-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Combines comfortable approved shapes in a short sequence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YOG-03",
+          "title": "Balance and stability",
+          "levels": [
+            {
+              "id": "YOG-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores stable seated/standing positions"
+              ]
+            },
+            {
+              "id": "YOG-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Maintains supported low-risk balance briefly"
+              ]
+            },
+            {
+              "id": "YOG-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Balances in approved simple tasks with appropriate support"
+              ]
+            },
+            {
+              "id": "YOG-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Adapts stance or support to a new low-risk task"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YOG-04",
+          "title": "Breath awareness and relaxation",
+          "levels": [
+            {
+              "id": "YOG-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Notices normal breathing during rest"
+              ]
+            },
+            {
+              "id": "YOG-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Follows a gentle natural-breath cue"
+              ]
+            },
+            {
+              "id": "YOG-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Chooses a calm pause or comfortable resting position"
+              ]
+            },
+            {
+              "id": "YOG-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Uses a chosen calming routine in a supported context"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YOG-05",
+          "title": "Sequence and safe practice",
+          "levels": [
+            {
+              "id": "YOG-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Joins or opts out of movement play"
+              ]
+            },
+            {
+              "id": "YOG-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Follows start/stop and space cues"
+              ]
+            },
+            {
+              "id": "YOG-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Remembers a short approved sequence",
+                "communicates limits"
+              ]
+            },
+            {
+              "id": "YOG-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Makes a short low-risk sequence with teacher guidance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "GYM",
+      "title": "Gymnastics",
+      "sourceAnchors": [
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "GYM-01",
+          "title": "Locomotion and shapes",
+          "levels": [
+            {
+              "id": "GYM-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores walking and body shapes"
+              ]
+            },
+            {
+              "id": "GYM-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Moves along simple paths",
+                "changes direction on cue"
+              ]
+            },
+            {
+              "id": "GYM-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Combines locomotor movements with control"
+              ]
+            },
+            {
+              "id": "GYM-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Links approved movements into a purposeful pattern"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GYM-02",
+          "title": "Balance and coordination",
+          "levels": [
+            {
+              "id": "GYM-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores stable positions"
+              ]
+            },
+            {
+              "id": "GYM-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Maintains low-level balance with support"
+              ]
+            },
+            {
+              "id": "GYM-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Moves between approved balance tasks",
+                "adjusts stance"
+              ]
+            },
+            {
+              "id": "GYM-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Combines low-level balance and movement in approved sequence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GYM-03",
+          "title": "Jump and landing foundations",
+          "levels": [
+            {
+              "id": "GYM-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores stopping and stable stance"
+              ]
+            },
+            {
+              "id": "GYM-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Practises coach-approved low-risk takeoff/landing tasks"
+              ]
+            },
+            {
+              "id": "GYM-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Shows controlled landing in reviewed drills"
+              ]
+            },
+            {
+              "id": "GYM-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Applies safe landing in varied approved coach-led tasks"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GYM-04",
+          "title": "Support and strength readiness",
+          "levels": [
+            {
+              "id": "GYM-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores body awareness and load-free movement"
+              ]
+            },
+            {
+              "id": "GYM-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Demonstrates coach-selected foundational support positions"
+              ]
+            },
+            {
+              "id": "GYM-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Maintains approved support with coach-confirmed form"
+              ]
+            },
+            {
+              "id": "GYM-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Combines support and movement only within approved readiness"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GYM-05",
+          "title": "Sequences and gym safety",
+          "levels": [
+            {
+              "id": "GYM-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Recognises stop cue",
+                "respects space"
+              ]
+            },
+            {
+              "id": "GYM-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Waits for turn",
+                "follows equipment rules"
+              ]
+            },
+            {
+              "id": "GYM-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Completes short approved floor sequence"
+              ]
+            },
+            {
+              "id": "GYM-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Remembers and adapts sequence with coach supervision"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "DAN",
+      "title": "Dance",
+      "sourceAnchors": [
+        "R01",
+        "R10",
+        "R11"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "DAN-01",
+          "title": "Pulse and timing",
+          "levels": [
+            {
+              "id": "DAN-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Responds to music or sound"
+              ]
+            },
+            {
+              "id": "DAN-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Moves with a steady beat for a short phrase"
+              ]
+            },
+            {
+              "id": "DAN-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Adapts to start/stop and tempo change"
+              ]
+            },
+            {
+              "id": "DAN-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Maintains chosen rhythm through an expressive sequence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAN-02",
+          "title": "Body and spatial awareness",
+          "levels": [
+            {
+              "id": "DAN-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores shapes in own space"
+              ]
+            },
+            {
+              "id": "DAN-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Changes direction and level comfortably"
+              ]
+            },
+            {
+              "id": "DAN-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Uses pathways and personal space in a group"
+              ]
+            },
+            {
+              "id": "DAN-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Plans and adapts movement in varied space"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAN-03",
+          "title": "Movement vocabulary",
+          "levels": [
+            {
+              "id": "DAN-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Imitates simple gestures"
+              ]
+            },
+            {
+              "id": "DAN-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Combines two comfortable movement patterns"
+              ]
+            },
+            {
+              "id": "DAN-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Uses several learned moves with transitions"
+              ]
+            },
+            {
+              "id": "DAN-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Chooses and varies movements for a theme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAN-04",
+          "title": "Sequence and memory",
+          "levels": [
+            {
+              "id": "DAN-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Joins repeated movement"
+              ]
+            },
+            {
+              "id": "DAN-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Recalls a short guided pattern"
+              ]
+            },
+            {
+              "id": "DAN-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Performs an approved sequence with fewer cues"
+              ]
+            },
+            {
+              "id": "DAN-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Creates or adapts a short sequence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAN-05",
+          "title": "Expression and collaboration",
+          "levels": [
+            {
+              "id": "DAN-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Shows preferences through movement"
+              ]
+            },
+            {
+              "id": "DAN-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Responds to a story or emotion prompt"
+              ]
+            },
+            {
+              "id": "DAN-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Communicates an idea through dance",
+                "cooperates"
+              ]
+            },
+            {
+              "id": "DAN-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Explains or demonstrates creative choices",
+                "shares with others"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "MUS",
+      "title": "Music and singing",
+      "sourceAnchors": [
+        "R01",
+        "R12"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "MUS-01",
+          "title": "Listening and sound",
+          "levels": [
+            {
+              "id": "MUS-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Notices contrasting sounds"
+              ]
+            },
+            {
+              "id": "MUS-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Recognises loud/soft or fast/slow",
+                "imitates sounds"
+              ]
+            },
+            {
+              "id": "MUS-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Identifies patterns and changes in familiar music"
+              ]
+            },
+            {
+              "id": "MUS-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Describes or represents musical contrasts in new pieces"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MUS-02",
+          "title": "Pulse and rhythm",
+          "levels": [
+            {
+              "id": "MUS-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Joins clapping or tapping"
+              ]
+            },
+            {
+              "id": "MUS-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Keeps a simple steady pulse with support"
+              ]
+            },
+            {
+              "id": "MUS-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Echoes short rhythmic patterns",
+                "distinguishes pulse from rhythm"
+              ]
+            },
+            {
+              "id": "MUS-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Creates and repeats a simple rhythmic phrase"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MUS-03",
+          "title": "Pitch and voice",
+          "levels": [
+            {
+              "id": "MUS-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores comfortable voice and sound"
+              ]
+            },
+            {
+              "id": "MUS-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Echoes a short melodic contour within comfort"
+              ]
+            },
+            {
+              "id": "MUS-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Matches familiar melodic patterns with suitable support"
+              ]
+            },
+            {
+              "id": "MUS-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Sings or plays a simple phrase expressively"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MUS-04",
+          "title": "Instrument and symbols",
+          "levels": [
+            {
+              "id": "MUS-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores safe sound-making objects"
+              ]
+            },
+            {
+              "id": "MUS-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Uses a suitable instrument purposefully",
+                "follows visual cues"
+              ]
+            },
+            {
+              "id": "MUS-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Plays a simple sequence using agreed symbols"
+              ]
+            },
+            {
+              "id": "MUS-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Combines patterns or uses introductory notation where appropriate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MUS-05",
+          "title": "Creation and ensemble",
+          "levels": [
+            {
+              "id": "MUS-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Chooses sounds",
+                "takes turns"
+              ]
+            },
+            {
+              "id": "MUS-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Contributes a short pattern in a group"
+              ]
+            },
+            {
+              "id": "MUS-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Listens and responds to another performer"
+              ]
+            },
+            {
+              "id": "MUS-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Creates and shares a short musical idea"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "FTB",
+      "title": "Football",
+      "sourceAnchors": [
+        "R10",
+        "R13"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "FTB-01",
+          "title": "Movement and ball familiarity",
+          "levels": [
+            {
+              "id": "FTB-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores rolling a soft ball",
+                "moves in space"
+              ]
+            },
+            {
+              "id": "FTB-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Stops a rolling ball",
+                "moves with it at comfortable pace"
+              ]
+            },
+            {
+              "id": "FTB-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Changes direction while maintaining control"
+              ]
+            },
+            {
+              "id": "FTB-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Adapts control to a simple play situation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "FTB-02",
+          "title": "Dribbling and control",
+          "levels": [
+            {
+              "id": "FTB-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores foot contact"
+              ]
+            },
+            {
+              "id": "FTB-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Guides ball toward an open target"
+              ]
+            },
+            {
+              "id": "FTB-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Dribbles around widely spaced markers",
+                "adjusts pace"
+              ]
+            },
+            {
+              "id": "FTB-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Chooses a path in a small-sided game"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "FTB-03",
+          "title": "Passing and receiving",
+          "levels": [
+            {
+              "id": "FTB-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Rolls or gently sends ball to partner"
+              ]
+            },
+            {
+              "id": "FTB-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Passes toward nearby target",
+                "stops incoming ball"
+              ]
+            },
+            {
+              "id": "FTB-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Passes and receives in simple paired play"
+              ]
+            },
+            {
+              "id": "FTB-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Chooses when to pass or retain possession in a game"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "FTB-04",
+          "title": "Shooting and spatial play",
+          "levels": [
+            {
+              "id": "FTB-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores sending ball to broad target"
+              ]
+            },
+            {
+              "id": "FTB-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Aims at a stationary target under coach guidance"
+              ]
+            },
+            {
+              "id": "FTB-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Chooses position and simple target during play"
+              ]
+            },
+            {
+              "id": "FTB-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Applies safe decisions in a game context"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "FTB-05",
+          "title": "Game habits and cooperation",
+          "levels": [
+            {
+              "id": "FTB-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Joins play voluntarily",
+                "follows stop cue"
+              ]
+            },
+            {
+              "id": "FTB-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Takes turns and respects boundaries"
+              ]
+            },
+            {
+              "id": "FTB-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Recognises teammates and simple rules"
+              ]
+            },
+            {
+              "id": "FTB-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Makes simple cooperative choices and reflects on play"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "CHS",
+      "title": "Chess and logical games",
+      "sourceAnchors": [
+        "R14",
+        "R01"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "CHS-01",
+          "title": "Board and spatial orientation",
+          "levels": [
+            {
+              "id": "CHS-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Sorts colours",
+                "explores inside/outside"
+              ]
+            },
+            {
+              "id": "CHS-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Identifies board squares and directions"
+              ]
+            },
+            {
+              "id": "CHS-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Finds coordinates or named positions with support"
+              ]
+            },
+            {
+              "id": "CHS-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Navigates unfamiliar board positions independently"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CHS-02",
+          "title": "Pieces and legal movement",
+          "levels": [
+            {
+              "id": "CHS-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Recognises selected pieces through stories"
+              ]
+            },
+            {
+              "id": "CHS-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Moves one taught piece legally in mini-game"
+              ]
+            },
+            {
+              "id": "CHS-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Uses multiple taught piece rules",
+                "distinguishes capture"
+              ]
+            },
+            {
+              "id": "CHS-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Applies legal moves in a full or simplified game"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CHS-03",
+          "title": "Goal and rules",
+          "levels": [
+            {
+              "id": "CHS-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Takes turns",
+                "understands simple goal"
+              ]
+            },
+            {
+              "id": "CHS-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Understands capture and protecting a piece"
+              ]
+            },
+            {
+              "id": "CHS-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Recognises check and responds legally",
+                "learns mate concept"
+              ]
+            },
+            {
+              "id": "CHS-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Recognises simple mate, draw and special rules when taught"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CHS-04",
+          "title": "Planning and tactics",
+          "levels": [
+            {
+              "id": "CHS-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Chooses between simple paths"
+              ]
+            },
+            {
+              "id": "CHS-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Anticipates one possible response in a mini-game"
+              ]
+            },
+            {
+              "id": "CHS-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Recognises simple threats or one-move tactics"
+              ]
+            },
+            {
+              "id": "CHS-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Explains short candidate moves and checks alternatives"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CHS-05",
+          "title": "Game habits and reflection",
+          "levels": [
+            {
+              "id": "CHS-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Enjoys play and can stop"
+              ]
+            },
+            {
+              "id": "CHS-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Waits and handles turns with support"
+              ]
+            },
+            {
+              "id": "CHS-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Reflects on one move without blame"
+              ]
+            },
+            {
+              "id": "CHS-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Plays a short suitable game and discusses a choice"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "MAT",
+      "title": "Mathematics and numeracy",
+      "sourceAnchors": [
+        "R01",
+        "R15",
+        "R16"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "MAT-01",
+          "title": "Number and counting",
+          "levels": [
+            {
+              "id": "MAT-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Matches small sets",
+                "joins counting songs"
+              ]
+            },
+            {
+              "id": "MAT-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Counts objects one-to-one",
+                "names total"
+              ]
+            },
+            {
+              "id": "MAT-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Compares and orders quantities",
+                "connects numerals"
+              ]
+            },
+            {
+              "id": "MAT-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Explains number relationships and flexible representations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MAT-02",
+          "title": "Operations",
+          "levels": [
+            {
+              "id": "MAT-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores joining and separating objects"
+              ]
+            },
+            {
+              "id": "MAT-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Solves small add/take-away stories with objects"
+              ]
+            },
+            {
+              "id": "MAT-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Represents part-whole relationships and simple operations"
+              ]
+            },
+            {
+              "id": "MAT-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Chooses and explains strategies for suitable problems"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MAT-03",
+          "title": "Patterns and classification",
+          "levels": [
+            {
+              "id": "MAT-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Matches colours/shapes",
+                "sorts by one feature"
+              ]
+            },
+            {
+              "id": "MAT-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Copies and extends a simple pattern"
+              ]
+            },
+            {
+              "id": "MAT-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Creates patterns",
+                "sorts using changing criteria"
+              ]
+            },
+            {
+              "id": "MAT-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Identifies pattern rule and predicts or explains extension"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MAT-04",
+          "title": "Shape, space and measure",
+          "levels": [
+            {
+              "id": "MAT-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores size, position and shape"
+              ]
+            },
+            {
+              "id": "MAT-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Compares length/size using objects",
+                "names common shapes"
+              ]
+            },
+            {
+              "id": "MAT-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Uses nonstandard measurement and spatial language"
+              ]
+            },
+            {
+              "id": "MAT-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Uses suitable units and representations when ready"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MAT-05",
+          "title": "Reasoning and math communication",
+          "levels": [
+            {
+              "id": "MAT-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Shows choices through objects or gesture"
+              ]
+            },
+            {
+              "id": "MAT-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Explains a simple comparison with support"
+              ]
+            },
+            {
+              "id": "MAT-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Represents reasoning in pictures, objects or words"
+              ]
+            },
+            {
+              "id": "MAT-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Checks an answer and explains an alternative strategy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "COM",
+      "title": "Storytelling and communication",
+      "sourceAnchors": [
+        "R01",
+        "R03",
+        "R17"
+      ],
+      "status": "draft",
+      "strands": [
+        {
+          "id": "COM-01",
+          "title": "Listening and comprehension",
+          "levels": [
+            {
+              "id": "COM-01.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Responds to familiar voice, gesture or story"
+              ]
+            },
+            {
+              "id": "COM-01.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Responds to simple meaningful instructions"
+              ]
+            },
+            {
+              "id": "COM-01.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Retells key details or follows a multi-step task with support"
+              ]
+            },
+            {
+              "id": "COM-01.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Explains meaning or responds to a new story question"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "COM-02",
+          "title": "Vocabulary and expression",
+          "levels": [
+            {
+              "id": "COM-02.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Names or signals familiar things"
+              ]
+            },
+            {
+              "id": "COM-02.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Uses words, signs or AAC to describe actions"
+              ]
+            },
+            {
+              "id": "COM-02.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Adds descriptive detail",
+                "uses new words in context"
+              ]
+            },
+            {
+              "id": "COM-02.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Chooses language to explain or communicate an idea"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "COM-03",
+          "title": "Narrative and sequence",
+          "levels": [
+            {
+              "id": "COM-03.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Explores pictures and story events"
+              ]
+            },
+            {
+              "id": "COM-03.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Orders two or three familiar events"
+              ]
+            },
+            {
+              "id": "COM-03.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Retells beginning, middle and ending with support"
+              ]
+            },
+            {
+              "id": "COM-03.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Creates a coherent story and adapts details for audience"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "COM-04",
+          "title": "Conversation and interaction",
+          "levels": [
+            {
+              "id": "COM-04.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Expresses preference or need"
+              ]
+            },
+            {
+              "id": "COM-04.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Takes turns in comfortable exchange"
+              ]
+            },
+            {
+              "id": "COM-04.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Asks or responds to relevant questions",
+                "builds on ideas"
+              ]
+            },
+            {
+              "id": "COM-04.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Participates in shared conversation using preferred mode"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "COM-05",
+          "title": "Creative expression and reflection",
+          "levels": [
+            {
+              "id": "COM-05.L0",
+              "level": "L0",
+              "candidateDescriptors": [
+                "Joins pretend play voluntarily"
+              ]
+            },
+            {
+              "id": "COM-05.L1",
+              "level": "L1",
+              "candidateDescriptors": [
+                "Acts or narrates a simple scene"
+              ]
+            },
+            {
+              "id": "COM-05.L2",
+              "level": "L2",
+              "candidateDescriptors": [
+                "Uses voice, gesture, drawing or AAC to express a character"
+              ]
+            },
+            {
+              "id": "COM-05.L3",
+              "level": "L3",
+              "candidateDescriptors": [
+                "Creates and shares a story",
+                "reflects on own choices"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

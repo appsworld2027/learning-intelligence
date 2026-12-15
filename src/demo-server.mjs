@@ -1,0 +1,8 @@
+import {createServer} from 'node:http';
+import {journey,draftPath,recommend} from './engine.mjs';
+import {skillOntology} from './ontology.mjs';
+import {draftBlueprints} from './catalog.mjs';
+import {parentScope,coachScope,records} from '../examples/fixture.mjs';
+// Loopback, read-only fixture preview; never accept real records, tokens or child IDs.
+export function makeDemoServer(){return createServer((req,res)=>{res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Cache-Control','no-store');let status=200,out;try{const url=new URL(req.url,'http://localhost');if(req.method!=='GET'||url.search){status=400;out={error:'FIXTURE_ONLY'};}else switch(url.pathname){case '/health':out={status:'ok',mode:'synthetic-only',productionReady:false};break;case '/v1/demo/skills':out=draftBlueprints;break;case '/v1/demo/ontology/drawing':out=skillOntology('drawing',{mode:'synthetic'});break;case '/v1/demo/ontology/yoga':out=skillOntology('yoga',{mode:'synthetic'});break;case '/v1/demo/coach':out={path:draftPath({discipline:'drawing',age:6,minutes:60,perWeek:3,mode:'synthetic'}),journey:journey(coachScope,records)};break;case '/v1/demo/parent':out={journey:journey(parentScope,records),home:recommend({discipline:'drawing',age:6,context:'parent',adultPresent:true,equipment:['age-safe crayons','paper'],mode:'synthetic'})};break;default:status=404;out={error:'NOT_FOUND'};}}catch{status=500;out={error:'DEMO_ERROR'};}res.writeHead(status);res.end(JSON.stringify(out));});}
+if(process.argv[1]&&new URL(import.meta.url).pathname===process.argv[1])makeDemoServer().listen(8765,'127.0.0.1',()=>console.log('Synthetic-only preview http://127.0.0.1:8765'));
