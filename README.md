@@ -43,3 +43,6 @@ npm run example:persistent  # disposable HTTP workflow, including restart and co
 - `src/local-service.mjs`, `src/client.mjs`, `contracts/service.d.ts`: actual synthetic request/response contract. `x-demo-actor` selects a fictional test relationship; it is not real authentication.
 - `src/coachplus-shadow.mjs`: read-only adapter for existing V4+ curriculum result and MonthRoadmap. Preserves existing template IDs, versions, real dates and durations; no live app integration or replacement of an approved plan.
 - 61 local automated tests, TypeScript client contract smoke check, persistent two-coach walkthrough including restart and corrected cross-skill projection. Existing production adapters, database deployment and specialist review remain outstanding.
+
+## Standalone SaaS demo
+Run `node studio/build.mjs` and open `studio/index.html` in a current Chrome browser. [Studio product direction and run guide](studio/README.md). The product console uses existing engine functions and fictional workspaces. Commercial account, live API access and billing are not yet implemented.
