@@ -13,6 +13,7 @@ function validRecord(e) {
  guard(['coach','parent'].includes(e.actorRole)&&observations.has(e.observation)&&supports.has(e.support),'INVALID_EVIDENCE_ENUM');
  guard(['direct_observation','parent_report'].includes(e.sourceType)&&((e.actorRole==='parent')===(e.sourceType==='parent_report')),'INVALID_SOURCE');
  guard(['pending','confirmed','retracted'].includes(e.status)&&typeof e.parentShared==='boolean','INVALID_REVIEW');
+ if(e.recordedAt!==undefined) guard(isDate(e.recordedAt),'INVALID_RECORDED_AT');
  if(e.replacesId!==undefined) guard(str(e.replacesId)&&e.replacesId!==e.id,'INVALID_CORRECTION');
  return e;
 }
@@ -23,7 +24,7 @@ export function scopedEvidence(scope,records) {
  const own=e=>scope.role==='parent'?e.actorRole==='parent'&&e.actorId===scope.actorId||e.actorRole==='coach'&&e.parentShared===true:e.actorRole==='coach'&&e.actorId===scope.actorId;
  const visible=[...seen.values()].filter(own);const superseded=new Set();
  // A confirmed private correction can invalidate an older shared fact without disclosing the new fact.
- for(const e of seen.values()){if(e.replacesId){const previous=seen.get(e.replacesId);guard(previous&&previous.actorId===e.actorId&&previous.actorRole===e.actorRole&&previous.criterionId===e.criterionId&&Date.parse(previous.at)<Date.parse(e.at),'INVALID_CORRECTION_CHAIN');if(e.status!=='pending')superseded.add(previous.id);}}
+ for(const e of seen.values()){if(e.replacesId){const previous=seen.get(e.replacesId);guard(previous&&previous.actorId===e.actorId&&previous.actorRole===e.actorRole&&previous.criterionId===e.criterionId&&Date.parse(previous.recordedAt??previous.at)<Date.parse(e.recordedAt??e.at),'INVALID_CORRECTION_CHAIN');if(e.status!=='pending')superseded.add(previous.id);}}
  return visible.filter(e=>e.status==='confirmed'&&!superseded.has(e.id)).sort((a,b)=>Date.parse(a.at)-Date.parse(b.at)||a.id.localeCompare(b.id));
 }
 export function journey(scope,records) {

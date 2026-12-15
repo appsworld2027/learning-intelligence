@@ -1,1 +1,17 @@
-{"name":"learning-intelligence","version":"0.1.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test tests/*.test.mjs","check":"node --test tests/*.test.mjs","demo":"node src/demo-server.mjs","example":"node examples/walkthrough.mjs"}}
+{
+  "name": "learning-intelligence",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --test tests/*.test.mjs",
+    "demo": "node src/demo-server.mjs",
+    "example": "node examples/walkthrough.mjs",
+    "local": "node src/local-service.mjs",
+    "example:persistent": "node examples/persistent-walkthrough.mjs"
+  }
+}

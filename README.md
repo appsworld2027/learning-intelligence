@@ -30,3 +30,16 @@ No live app code is changed. No model is called. Do not interpret any generated 
 - `src/app-projections.mjs`: separate Coach and Parent data payloads, including evidence-linked timelines and cross-skill examples.
 - Fixed synthetic endpoints: `/v1/demo/ontology/<discipline>`, `/v1/demo/programme/<discipline>`, `/v1/demo/app/coach`, `/v1/demo/app/parent`. Discipline aliases in `src/catalog.mjs`.
 - 42 local automated tests; no app integration, hosted deployment, real child records or specialist approval yet. See [checkpoint](docs/SESSION_STATE.md).
+
+## W2 persistent synthetic learning service
+
+```sh
+npm run local               # loopback only: http://127.0.0.1:8766
+npm run example:persistent  # disposable HTTP workflow, including restart and correction
+```
+
+- `src/ledger.mjs`: persistent append-only operation history in an atomic-replace local JSON file, explicit draft/confirm, correction/retraction/sharing changes, idempotent operation receipts, and re-projection. Single-process demo only; `.local/` is ignored by Git.
+- `src/feedback.mjs`: conservative deterministic note-to-observation proposals across ten disciplines. Unknown cues stay unknown, exposure is distinct from performance, conflicting/uncertain notes remain unmapped. No automatic assessment writes or LLM calls.
+- `src/local-service.mjs`, `src/client.mjs`, `contracts/service.d.ts`: actual synthetic request/response contract. `x-demo-actor` selects a fictional test relationship; it is not real authentication.
+- `src/coachplus-shadow.mjs`: read-only adapter for existing V4+ curriculum result and MonthRoadmap. Preserves existing template IDs, versions, real dates and durations; no live app integration or replacement of an approved plan.
+- 61 local automated tests, TypeScript client contract smoke check, persistent two-coach walkthrough including restart and corrected cross-skill projection. Existing production adapters, database deployment and specialist review remain outstanding.
