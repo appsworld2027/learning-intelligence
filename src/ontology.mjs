@@ -1,7 +1,24 @@
+import {pilotMilestones,PILOT_VERSION} from '../curriculum/pilot.mjs';
 import {draftBlueprints, criteria, activities, skillCode} from './catalog.mjs';
 // Draft graph: progression cells are NOT validated milestones. No age-based mastery.
-export const ONTOLOGY_VERSION='ontology-draft-1';
+export const ONTOLOGY_VERSION='ontology-draft-2';
 const sources={R01:{scope:'foundational-stage curriculum',url:'https://www.ncert.nic.in/flipbook/NCF/National_Curriculum_Framework_for_Foundational_Stage_2022/files/basic-html/page35.html'},R03:{scope:'authentic observation',url:'https://www.naeyc.org/resources/position-statements/dap/assessing-development/'},R04:{scope:'art curriculum comparator, not preschool norms',url:'https://www.gov.uk/government/publications/national-curriculum-in-england-art-and-design-programmes-of-study/national-curriculum-in-england-art-and-design-programmes-of-study'},R07:{scope:'research anchor only; pose eligibility not established',url:'https://yoga.ayush.gov.in/WHOCC/Books2/Yoga%20for%20Children.pdf'}};
+sources.R20={scope:'early years self-expression and creative exploration',url:'https://help-for-early-years-providers.education.gov.uk/areas-of-learning/expressive-arts-and-design/self-expression'};
+sources.R21={scope:'yoga guidance and limitations; not child pose clearance',url:'https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety/'};
+Object.assign(sources,{
+ R05:{scope:'explicit taught phonics and decodable reading',url:'https://www.gov.uk/government/publications/the-reading-framework-teaching-the-foundations-of-literacy'},
+ R06:{scope:'foundational language and literacy',url:'https://www.ncf.ncert.gov.in/ncf-fs-2022'},
+ R08:{scope:'gymnastics coach instruction',url:'https://members.usagym.org/pages/education/courses/U100/'},
+ R09:{scope:'gymnastics safety',url:'https://www.healthychildren.org/English/healthy-living/sports/Pages/Gymnastics.aspx'},
+ R10:{scope:'physical education comparator',url:'https://www.gov.uk/government/publications/national-curriculum-in-england-physical-education-programmes-of-study/national-curriculum-in-england-physical-education-programmes-of-study'},
+ R11:{scope:'dance creating and responding',url:'https://www.nationalartsstandards.org/customize-handbook?discipline=Dance&display_options=eq_el%2Cprocess_components&grade_level=PK-2%2CPK%2CK%2C1st%2C2nd%2C3+-+5%2C3rd%2C4th%2C5th&process=Creating%2CPerforming%2FPresenting%2FProducing%2CResponding%2CConnecting'},
+ R12:{scope:'music listening, performance and creation comparator',url:'https://www.gov.uk/government/publications/national-curriculum-in-england-music-programmes-of-study/national-curriculum-in-england-music-programmes-of-study'},
+ R13:{scope:'football play-practice-play age 4–8',url:'https://www.fifatrainingcentre.com/en/practice/grassroots/grassroots-and-youth-football-essentials/grassroots-coaching-essentials/an-introduction-to-play-practice-play.php'},
+ R14:{scope:'chess early years 5–6 with extension to 7–8',url:'https://eys.fide.com/en/bl3a1.php'},
+ R15:{scope:'foundational maths',url:'https://www.ncf.ncert.gov.in/ncf-fs-2022'},
+ R16:{scope:'maths pedagogy and representation',url:'https://educationendowmentfoundation.org.uk/early-years/maths/effective-pedagogy-mathematics'},
+ R17:{scope:'communication and language teaching',url:'https://educationendowmentfoundation.org.uk/early-years/toolkit/communication-and-language-approaches'}
+});
 const seed=[
  {id:'ART.TOOL.REGION.L2.M01',skill:'ART',strand:'ART-01',level:'L2',title:'Intentional colouring within a chosen broad area',prerequisites:[{id:'ART-01.L1',kind:'soft'}],risk:'low',reviewStatus:'draft',sources:['R01','R03','R04'],criteria:['ART.TOOL.REGION.L2.M01.direct_strokes','ART.TOOL.REGION.L2.M01.adjust_direction','ART.TOOL.REGION.L2.M01.colour_choice'],adaptations:['Offer accessible tools and large paper.','Allow open-ended drawing as an alternative.'],counterexamples:['A finished picture alone does not establish prompting or stroke sequence.','Adult-coloured regions cannot count as child performance.']},
  {id:'YOG.MOB.COMFORT.L1.M01',skill:'YOG',strand:'YOG-05',level:'L1',title:'Comfort, stopping and choice during supervised movement',prerequisites:[],risk:'low',reviewStatus:'draft',sources:['R01','R03','R07'],criteria:['YOG.MOB.COMFORT.L1.M01.stop_cue','YOG.MOB.COMFORT.L1.M01.pause'],adaptations:['Respect refusal and ordinary rest.','Qualified coach selects reviewed movement; no pose instructions.'],counterexamples:['Watching a movement does not establish performance.','Age or another skill never establishes physical readiness.']},
@@ -10,8 +27,8 @@ const seed=[
 export function buildOntology(){
  const nodes=[];const edges=[];const add=(n)=>nodes.push(n);const edge=(from,to,kind)=>edges.push({from,to,kind});
  for(const s of draftBlueprints.skills){add({id:s.skill,type:'skill',title:s.title});for(const t of s.strands){add({id:t.id,type:'strand',skill:s.skill,title:t.title});edge(s.skill,t.id,'contains');for(const l of t.levels){add({id:l.id,type:'progression_cell',skill:s.skill,level:l.level,title:l.candidateDescriptors.join('; ')});edge(t.id,l.id,'contains');}}}
- for(const m of seed){add({...structuredClone(m),type:'milestone'});edge(m.strand,m.id,'contains');for(const p of m.prerequisites)edge(p.id,m.id,p.kind==='hard'?'hard_prerequisite':'soft_prerequisite');for(const id of m.criteria){const c=criteria[id];const criterionId=id===m.id?id+'#reference':id;add({id:criterionId,type:'criterion',skill:c.skill,title:c.title,risk:c.risk,evidenceKey:id,domain:c.domain??null,rubric:{introduced:'Exposure only',attempted:'Attempt, no demonstrated capability',supported:'Observed with recorded support',independent:'Observed without prompting in this task',consistent:'Not enabled before specialist review'}});edge(m.id,criterionId,'contains');}}
- for(const a of activities){add({id:a.id,type:'activity',skill:a.skill,title:a.title,context:a.context,risk:a.risk,reviewStatus:'draft'});for(const t of a.targets)edge(a.id,t,'practises');}
+ for(const m of [...seed,...pilotMilestones.map(m=>({...m,criteria:[m.criterion],adaptations:[m.adaptation],counterexamples:[m.caveat]}))]){add({...structuredClone(m),type:'milestone'});edge(m.strand,m.id,'contains');if(m.version===PILOT_VERSION)edge(m.strand+'.'+m.level,m.id,'maps_to');for(const p of m.prerequisites)edge(p.id,m.id,p.kind==='hard'?'hard_prerequisite':'soft_prerequisite');for(const id of m.criteria){const c=criteria[id];const criterionId=id===m.id?id+'#reference':id;add({id:criterionId,type:'criterion',skill:c.skill,title:c.title,risk:c.risk,evidenceKey:id,domain:c.domain??null,curriculumVersion:c.version??'draft-1',sources:c.source,rubric:{introduced:'Exposure only; no performance asserted',attempted:'Attempt, no demonstrated capability',supported:c.title+' with recorded support',independent:c.title+' without prompting in this task',consistent:'Not enabled before specialist review'}});edge(m.id,criterionId,'contains');}}
+ for(const a of activities){add({id:a.id,type:'activity',skill:a.skill,title:a.title,context:a.context,risk:a.risk,reviewStatus:'draft',version:a.version??null});for(const t of a.targets)edge(a.id,t,'practises');}
  return {version:ONTOLOGY_VERSION,publicationStatus:'draft_only',nodes,edges,sources:structuredClone(sources)};
 }
 export function validateOntology(graph){

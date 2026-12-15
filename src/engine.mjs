@@ -9,7 +9,7 @@ function guard(cond,msg) { if(!cond) throw new Error(msg); }
 function demoScope(scope) { guard(scope?.mode==='synthetic' && /^demo-[a-z0-9-]+$/.test(scope.childId??'') && /^demo-[a-z0-9-]+$/.test(scope.actorId??'') && ['coach','parent'].includes(scope.role),'SYNTHETIC_SCOPE_REQUIRED'); }
 function validRecord(e) {
  guard(e && str(e.id)&&str(e.childId)&&str(e.sessionId)&&str(e.actorId)&&str(e.context)&&isDate(e.at),'INVALID_EVIDENCE');
- guard(Object.hasOwn(criteria,e.criterionId)&&e.curriculumVersion===VERSION,'UNKNOWN_CRITERION_OR_VERSION');
+ guard(Object.hasOwn(criteria,e.criterionId)&&e.curriculumVersion===(criteria[e.criterionId].version??VERSION),'UNKNOWN_CRITERION_OR_VERSION');
  guard(['coach','parent'].includes(e.actorRole)&&observations.has(e.observation)&&supports.has(e.support),'INVALID_EVIDENCE_ENUM');
  guard(['direct_observation','parent_report'].includes(e.sourceType)&&((e.actorRole==='parent')===(e.sourceType==='parent_report')),'INVALID_SOURCE');
  guard(['pending','confirmed','retracted'].includes(e.status)&&typeof e.parentShared==='boolean','INVALID_REVIEW');
@@ -34,7 +34,7 @@ export function journey(scope,records) {
  const prior=last&&usable.slice(0,-1).reverse().find(e=>e.context===last.context&&e.actorRole===last.actorRole&&e.actorId===last.actorId&&e.sessionId!==last.sessionId&&Date.parse(e.at)<Date.parse(last.at));
  const reduced=!!(prior&&rank[last.support]<rank[prior.support]);
  const increased=!!(prior&&rank[last.support]>rank[prior.support]);
- progress.push({criterionId:id,skill:node.skill,title:node.title,state,evidenceIds:all.map(e=>e.id),latestDemonstration:last?.id??null,source:last?.actorRole??null,comparison:reduced?'less_support':increased?'mixed_support':null});
+ progress.push({criterionId:id,skill:node.skill,curriculumVersion:node.version??VERSION,title:node.title,state,evidenceIds:all.map(e=>e.id),latestDemonstration:last?.id??null,source:last?.actorRole??null,comparison:reduced?'less_support':increased?'mixed_support':null,timeline:all.map(e=>({evidenceId:e.id,at:e.at,sessionId:e.sessionId,observation:e.observation,support:e.support,source:e.actorRole,context:e.context}))});
  if(reduced)insights.push({skill:node.skill,kind:'reduced_support',text:`Less support was reported for ${node.title.toLowerCase()} in a comparable activity.`,evidenceIds:[prior.id,last.id],source:last.actorRole});
  if(increased)insights.push({skill:node.skill,kind:'mixed_evidence',text:`Support varied for ${node.title.toLowerCase()}; consider another observation in a comparable context.`,evidenceIds:[prior.id,last.id],source:last.actorRole});
  }
@@ -50,9 +50,9 @@ export function draftPath({discipline,age,minutes,perWeek,mode='production'}={})
  // Concepts only, never automatically infer level or issue a physical exercise instruction.
  return {pack:code,version:draftBlueprints.version,status:'unreviewed_concept',title:skill.title,missing:['age','minutes','perWeek'].filter(k=>({age,minutes,perWeek})[k]===undefined),opportunities:perWeek?perWeek*4:null,sequence:Array.from({length:4},(_,i)=>({week:i+1,theme:themes[i],plannedOnly:true})),strands:skill.strands.map(s=>({id:s.id,title:s.title})),reviewRequired:true};
 }
-export function recommend({discipline,age,context,equipment=[],minutes=10,adultPresent=false,qualifiedCoach=false,mode='production'}={}) {
+export function recommend({discipline,age,context,equipment=[],minutes=10,adultPresent=false,qualifiedCoach=false,mode='production',version=VERSION}={}) {
  guard(['coach','parent','child_directed'].includes(context),'INVALID_CONTEXT');guard(Array.isArray(equipment)&&equipment.every(str),'INVALID_EQUIPMENT');guard(Number.isInteger(minutes)&&minutes>0&&minutes<=120,'INVALID_DURATION');
  if(mode!=='synthetic')return {status:'blocked_unreviewed',activities:[]};const code=skillCode(discipline);if(!code||!Number.isInteger(age)||age<3||age>8)return {status:'missing_or_unsupported_context',activities:[]};
- if(context!=='coach'&&!adultPresent||code==='YOG'&&context==='coach'&&!qualifiedCoach)return {status:'supervision_required',activities:[]};
- return {status:'draft_preview_only',activities:activities.filter(a=>a.skill===code&&a.context===context&&a.minAge<=age&&a.maxAge>=age&&a.minutes<=minutes&&a.risk==='low'&&a.equipment.every(x=>equipment.includes(x))).map(a=>({...structuredClone(a),reviewRequired:true}))};
+ if(context!=='coach'&&!adultPresent||['YOG','GYM','FTB'].includes(code)&&context==='coach'&&!qualifiedCoach)return {status:'supervision_required',activities:[]};
+ return {status:'draft_preview_only',activities:activities.filter(a=>(a.version??VERSION)===version&&a.skill===code&&a.context===context&&a.minAge<=age&&a.maxAge>=age&&a.minutes<=minutes&&a.risk==='low'&&a.equipment.every(x=>equipment.includes(x))).map(a=>({...structuredClone(a),reviewRequired:true}))};
 }
